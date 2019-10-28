@@ -1,1 +1,1 @@
-Welcome to the Random-Square wiki!
+Welcome to the Random Square wiki!
