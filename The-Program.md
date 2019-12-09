@@ -4,3 +4,6 @@ When people see the same color scale and with similar objects sees the harmony. 
 ![](https://github.com/Klkiim/Random-Square/blob/master/Captura%20de%20pantalla%20a%202019-11-04%2023-05-52.png)
 ![](https://github.com/Klkiim/Random-Square/blob/master/Captura%20de%20pantalla%20a%202019-11-04%2023-06-17.png)
 ![](https://github.com/Klkiim/Random-Square/blob/master/Captura%20de%20pantalla%20a%202019-11-04%2023-09-33.png)
+
+
+[Home](https://github.com/Klkiim/Basic-Paint/wiki/Home)
